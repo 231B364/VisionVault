@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="shield-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="glow-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="512" height="512" rx="80" fill="#0F0F23"/>
+  
+  <!-- Glow Effect -->
+  <circle cx="256" cy="256" r="200" fill="url(#glow-gradient)" opacity="0.4"/>
+  
+  <!-- Shield Outline -->
+  <path d="M256 64L128 128V256C128 339.52 192.48 393.92 256 416C319.52 393.92 384 339.52 384 256V128L256 64Z" 
+        fill="url(#shield-gradient)" 
+        opacity="0.15"/>
+  <path d="M256 64L128 128V256C128 339.52 192.48 393.92 256 416C319.52 393.92 384 339.52 384 256V128L256 64Z" 
+        stroke="url(#shield-gradient)" 
+        stroke-width="8" 
+        stroke-linecap="round" 
+        stroke-linejoin="round" 
+        fill="none"/>
+  
+  <!-- Lock Symbol -->
+  <g transform="translate(256, 256)">
+    <!-- Lock Body -->
+    <rect x="-40" y="-10" width="80" height="60" rx="8" 
+          fill="url(#shield-gradient)" 
+          opacity="0.3"/>
+    <rect x="-40" y="-10" width="80" height="60" rx="8" 
+          stroke="url(#shield-gradient)" 
+          stroke-width="4" 
+          fill="none"/>
+    
+    <!-- Lock Shackle -->
+    <path d="M -30 -10 L -30 -40 C -30 -56.57 -16.57 -70 0 -70 C 16.57 -70 30 -56.57 30 -40 L 30 -10" 
+          stroke="url(#shield-gradient)" 
+          stroke-width="4" 
+          stroke-linecap="round" 
+          fill="none"/>
+    
+    <!-- Keyhole -->
+    <circle cx="0" cy="15" r="8" fill="#8B5CF6"/>
+    <rect x="-3" y="15" width="6" height="20" rx="2" fill="#8B5CF6"/>
+  </g>
+</svg>
